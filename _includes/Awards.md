@@ -1,3 +1,4 @@
+<!--
 ## Honors and Awards
 
 <div class="competition-list honors-grid">
@@ -85,3 +86,4 @@
     }
   }
 </style>
+-->
