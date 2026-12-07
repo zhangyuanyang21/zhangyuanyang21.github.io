@@ -61,6 +61,18 @@ main:
     image: ./assets/img/MGLC.png
     primary_author: true
     
+  - title: "Knowledge Bridger: Towards Training-Free Missing Modality Completion"
+    authors: "Guanzhou Ke, Shengfeng He, Xiaoli Wang, Bo Wang, Guoqing Chao, <strong>Yuanyang Zhang</strong>, Yi Xie, Hexing Su"
+    conference_short: CVPR 
+    conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025."
+    pdf: https://openaccess.thecvf.com/content/CVPR2025/papers/Ke_Knowledge_Bridger_Towards_Training-Free_Missing_Modality_Completion_CVPR_2025_paper.pdf
+    code: https://github.com/Guanzhou-Ke/Knowledge-Bridger
+    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
+    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:iorledJl85cJ:scholar.google.com/&output=citation&scisdr=CgIiUOuJEO7mj1EYinM:AAZF9b8AAAAAaJIeknMHJDD5yIMNsTiCMmbGRnU&scisig=AAZF9b8AAAAAaJIekpNmA9zxvzIfah4ueYWf8iM&scisf=4&ct=citation&cd=-1&hl=zh-CN
+    # notes: Oral Presentation
+    image: ./assets/img/KB.jpg
+    primary_author: true
+    
   - title: "Incomplete Multi-view Clustering via Diffusion Contrastive Generation"
     authors: "<strong>Yuanyang Zhang*</strong>, Yijie Lin*, Weiqing Yan, Li Yao<sup>†</sup>, Xinhang Wan, Guangyuan Li, Chao Zhang, Guanzhou Ke, Jie Xu"
     conference_short: AAAI
