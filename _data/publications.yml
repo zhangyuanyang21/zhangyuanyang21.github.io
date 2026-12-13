@@ -28,7 +28,7 @@ main:
     venue: "ACM MM 2026"   # tag shown on the page
     conference: "ACM International Conference on Multimedia (ACM MM), 2026."
     pdf: https://dl.acm.org/doi/10.1145/3767308.3835003
-    code: 
+    code: https://github.com/tanghaotian3845/EGRA
     bibtex:
     image: ./assets/img/EGRA.png
     primary_author: false
