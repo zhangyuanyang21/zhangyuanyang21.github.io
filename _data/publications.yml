@@ -1,0 +1,188 @@
+main:
+
+  - title: "Prompt Contamination in Realistic Universal Cross-Domain Retrieval: Diagnosis and Text-Guided Rectification"
+    authors: "Jiangyue Chen, Li Yao<sup>†</sup>, <strong>Yuanyang Zhang</strong><sup>†</sup>, Xinwei Li"
+    conference_short: CIKM
+    venue: "CIKM 2026"   # tag shown on the page
+    conference: "ACM International Conference on Information and Knowledge Management (CIKM), 2026."
+    pdf: https://dl.acm.org/doi/10.1145/3799682.3840693
+    code: https://github.com/YUEcjy13/TGR-Net
+    bibtex:
+    image: ./assets/img/tgr-net-architecture.png
+    primary_author: false
+
+  - title: "BiFocus: Evidence-Grounded Patch and Query-Token Calibration for Visual Document Retrieval"
+    authors: "Jiangyue Chen, Li Yao<sup>†</sup>, <strong>Yuanyang Zhang</strong><sup>†</sup>, Xinwei Li"
+    conference_short: CIKM
+    venue: "CIKM 2026"   # tag shown on the page
+    conference: "ACM International Conference on Information and Knowledge Management (CIKM), 2026."
+    pdf: https://dl.acm.org/doi/10.1145/3799682.3840605
+    code: https://github.com/YUEcjy13/BiFocus
+    bibtex:
+    image: ./assets/img/bifocus-method.png
+    primary_author: false
+
+  - title: "Evidence-Grounded Reliable Anchoring for Interactive Text-to-Image Person Re-identification"
+    authors: "Haotian Tang, Li Yao<sup>†</sup>, <strong>Yuanyang Zhang</strong><sup>†</sup>"
+    conference_short: ACM MM
+    venue: "ACM MM 2026"   # tag shown on the page
+    conference: "ACM International Conference on Multimedia (ACM MM), 2026."
+    pdf: https://dl.acm.org/doi/10.1145/3767308.3835003
+    code: 
+    bibtex:
+    image: ./assets/img/EGRA.png
+    primary_author: false
+
+  - title: "3D Object Detection and Knowledge Distillation in Autonomous Driving: A Survey"
+    authors: "Weiqing Yan, Changhong Bu, <strong>Yuanyang Zhang</strong>, Guanghui Yue, Wei Zhou, Xiatian Zhu, Jungong Han"
+    conference_short: Information Fusion
+    venue: "Information Fusion 2026"   # tag shown on the page
+    conference: "Information Fusion."
+    pdf: https://www.sciencedirect.com/science/article/pii/S1566253526005828
+    code: https://github.com/XiaoBuHaHa/Knowledge_Distillation_Methods_for_3D_Object_Detection_in_Autonomous_Driver
+    bibtex:
+    image: ./assets/img/3DOD.png
+    primary_author: false
+
+  - title: "Structure-Aware Conditional Diffusion Generation for Incomplete Multi-View Clustering"
+    authors: "<strong>Yuanyang Zhang</strong>, Yijie Lin, Xinhang Wan, Jie Xu, Li Yao<sup>†</sup>, Weiqing Yan, Chang Tang"
+    conference_short: TKDE  
+    venue: "TKDE 2026"   # tag shown on the page
+    conference: "IEEE Transactions on Knowledge and Data Engineering"
+    pdf: https://ieeexplore.ieee.org/abstract/document/11433015
+    code: 
+    bibtex:
+    image: ./assets/img/SACDG.png
+    primary_author: true
+
+  - title: "Mamba-Driven Multi-View Discriminative Clustering via Global-Local Cross-View Sequence Modeling"
+    authors: "<strong>Yuanyang Zhang</strong>, Xinhang Wan, Chao Zhang, Jie Xu, Cunjian Chen, Tien-Tsin Wong, Li Yao<sup>†</sup>, Yijie Lin<sup>†</sup>"
+    conference_short: AAAI Oral
+    venue: "AAAI 2026 Oral"   # tag shown on the page
+    conference: "AAAI Conference on Artificial Intelligence (AAAI), 2026."
+    pdf: https://ojs.aaai.org/index.php/AAAI/article/view/40082
+    code: https://github.com/zhangyuanyang21/2026-AAAI-MGLC
+    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
+    bibtex:
+    image: ./assets/img/MGLC.png
+    primary_author: true
+    
+  - title: "Knowledge Bridger: Towards Training-Free Missing Modality Completion"
+    authors: "Guanzhou Ke, Shengfeng He, Xiaoli Wang, Bo Wang, Guoqing Chao, <strong>Yuanyang Zhang</strong>, Yi Xie, Hexing Su"
+    conference_short: CVPR 
+    venue: "CVPR 2025"   # tag shown on the page
+    conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025."
+    pdf: https://openaccess.thecvf.com/content/CVPR2025/papers/Ke_Knowledge_Bridger_Towards_Training-Free_Missing_Modality_Completion_CVPR_2025_paper.pdf
+    code: https://github.com/Guanzhou-Ke/Knowledge-Bridger
+    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
+    bibtex:
+    # notes: Oral Presentation
+    image: ./assets/img/KB.jpg
+    primary_author: false
+    
+  - title: "Incomplete Multi-view Clustering via Diffusion Contrastive Generation"
+    authors: "<strong>Yuanyang Zhang*</strong>, Yijie Lin*, Weiqing Yan, Li Yao<sup>†</sup>, Xinhang Wan, Guangyuan Li, Chao Zhang, Guanzhou Ke, Jie Xu"
+    conference_short: AAAI
+    venue: "AAAI 2025"   # tag shown on the page
+    conference: "AAAI Conference on Artificial Intelligence (AAAI), 2025."
+    pdf: https://ojs.aaai.org/index.php/AAAI/article/view/34424
+    code: https://github.com/zhangyuanyang21/2025-AAAI-DCG
+    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
+    bibtex:
+    # notes: Oral Presentation
+    image: ./assets/img/DCG.png
+    primary_author: true
+    
+  - title: "Multi-branch Space Sharing Feature Aggregation for contrastive multi-view clustering"
+    authors: "<strong>Yuanyang Zhang</strong>, Weiqing Yan<sup>†</sup>, Chang Tang, Wujie Zhou, Jian Jin"
+    conference_short: PR
+    venue: "PR 2025"   # tag shown on the page
+    conference: "Pattern Recognition."
+    pdf: https://www.sciencedirect.com/science/article/pii/S0031320325003644
+    code: https://github.com/zhangyuanyang21/MS2FA-CMVC
+    bibtex:
+    image: ./assets/img/MS2FA.png
+    # notes: Early Accept
+    primary_author: true
+
+  - title: "Ref2Inpaint: 3D Gaussian Inpainting via Visibility-Aware Mask Refinement and VLM-Guided Reference Retrieval."
+    authors: "Yining Xu, <strong>Yuanyang Zhang</strong>, Jingjiao You, Yingjie Huang, Jianbo Mei, Yilong Liu, Li Yao<sup>†</sup>"
+    conference_short: ICMR
+    venue: "ICMR 2026"   # tag shown on the page
+    conference: "International Conference on Multimedia Retrieval (ICMR), 2026."
+    pdf: https://dl.acm.org/doi/10.1145/3805622.3810750
+    bibtex:
+    image: ./assets/img/Ref2Inpaint.png
+    code: 
+
+  - title: "GlassSplat: Geometric Consistency and Pruning for Reflection-Free 3D Scene Reconstruction."
+    authors: "Jingjiao You, <strong>Yuanyang Zhang</strong>, Yining Xu, Yunjie Zhang, Li Yao<sup>†</sup>, Cunjian Chen<sup>†</sup>, Tien-Tsin Wong<sup>†</sup>"
+    conference_short: ICMR
+    venue: "ICMR 2026"   # tag shown on the page
+    conference: "International Conference on Multimedia Retrieval (ICMR), 2026."
+    pdf: https://dl.acm.org/doi/10.1145/3805622.3810712
+    bibtex:
+    image: ./assets/img/GlassSplat.png
+    code: 
+
+  - title: "SaF-AD: Saliency-Adaptive and Feature-Consistent Diffusion for Industrial Anomaly Detection."
+    authors: "Yilong Liu, <strong>Yuanyang Zhang</strong>, Zirui Luo, Kaixi Xu, Yining Xu, Li Yao<sup>†</sup>"
+    conference_short: ICMR
+    venue: "ICMR 2026"   # tag shown on the page
+    conference: "International Conference on Multimedia Retrieval (ICMR), 2026."
+    pdf: https://dl.acm.org/doi/10.1145/3805622.3810806
+    bibtex:
+    image: ./assets/img/Saf-AD.png
+    code: 
+    
+  - title: "SAND: Semantic-Aware Anomaly Detection withRegion-Consistent Memory for Noisy Training"
+    authors: "Kaixi Xu, <strong>Yuanyang Zhang</strong>, Yilong Liu, Yutong He, Li Yao<sup>†</sup>"
+    conference_short: ICMR
+    venue: "ICMR 2026"   # tag shown on the page
+    conference: "International Conference on Multimedia Retrieval (ICMR), 2026."
+    pdf: https://dl.acm.org/doi/epdf/10.1145/3805622.3810738
+    bibtex:
+    image: ./assets/img/SAND.png
+    code: 
+    
+  - title: "Robust Cross-Modal Deepfake Detection via Facial UV Maps and Momentum Contrastive Learning"
+    authors: "Yuesen Tang, <strong>Yuanyang Zhang</strong>, Wangxiao Mao, Li Yao<sup>†</sup>"
+    conference_short: RAID
+    venue: "RAID 2025"   # tag shown on the page
+    conference: "The 28th International Symposium on Research in Attacks, Intrusions and Defenses (RAID 2025)."
+    pdf: https://ieeexplore.ieee.org/abstract/document/11352495
+    code: 
+    bibtex:
+    image: ./assets/img/FUME.png
+    # notes: Early Accept
+
+  - title: "LO-Gaussian: Gaussian Splatting for Low-light and Overexposure Scenes through Simulated Filter"
+    authors: "Jingjiao You, <strong>Yuanyang Zhang</strong>, Tianchen Zhou, Yecheng Zhao, Li Yao<sup>†</sup>"
+    conference_short: PG
+    venue: "PG 2024"   # tag shown on the page
+    conference: "Pacific Graphics, 2024."
+    pdf: https://diglib.eg.org/handle/10.2312/pg20241301
+    bibtex:
+    image: ./assets/img/LO-Gaussian.png
+    code: 
+    
+  - title: "Anchor-sharing and Cluster-wise Contrastive Network for Multi-View Representation Learning"
+    authors: "Weiqing Yan, <strong>Yuanyang Zhang</strong>, Chang Tang<sup>†</sup>, Wujie Zhou, Weisi Lin"
+    conference_short: TNNLS
+    venue: "TNNLS 2024"   # tag shown on the page
+    conference: "IEEE Transactions on Neural Networks and Learning Systems."
+    pdf: https://ieeexplore.ieee.org/document/10430449
+    bibtex:
+    image: ./assets/img/ACCMVC.png
+    code: https://github.com/zhangyuanyang21/2024-TNNLS-ACCMVC 
+    
+  - title: "GCFAgg: Global and Cross-view Feature Aggregation for Multi-view Clustering"
+    authors: "Weiqing Yan, <strong>Yuanyang Zhang</strong>, Chenlei Lv, Chang Tang<sup>†</sup>, Guanghui Yue, Liang Liao, Weisi Lin"
+    conference_short: CVPR
+    venue: "CVPR 2023"   # tag shown on the page
+    conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023."
+    pdf: https://openaccess.thecvf.com/content/CVPR2023/papers/Yan_GCFAgg_Global_and_Cross-View_Feature_Aggregation_for_Multi-View_Clustering_CVPR_2023_paper.pdf
+    bibtex:
+    image: ./assets/img/GCFAggMVC.png
+    code: https://github.com/Galaxy922/GCFAggMVC
+

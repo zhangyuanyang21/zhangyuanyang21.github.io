@@ -1,0 +1,47 @@
+{% assign link = include.link %}
+{% assign cite = site.data.citations.papers[link.title] %}
+{% assign venue_full = link.conference | strip %}
+
+<li{% if include.extra_class %} class="{{ include.extra_class }}"{% endif %}>
+<div class="pub-row">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 12px;padding-left: 12px; width: 180px; flex: 0 0 180px;">
+    {% if link.image %}
+    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100;height=40%">
+    {% endif %}
+  </div>
+  <div class="col-sm-9" style="position: relative;padding-right: 12px;padding-left: 16px; flex: 1; min-width: 0;">
+      <div class="title">{% if link.pdf %}<a href="{{ link.pdf }}">{{ link.title }}</a>{% else %}<span class="title-text">{{ link.title }}</span>{% endif %}</div>
+      <div class="author">{{ link.authors }}</div>
+    <div class="pub-tags">
+      {% if link.venue or link.conference_short %}
+      <span class="pub-pill pub-venue" title="{{ venue_full }}">{{ link.venue | default: link.conference_short | strip }}</span>
+      {% endif %}
+      {% if cite and cite.cites > 0 %}
+        {% if cite.url and cite.url != "" %}
+      <a class="pub-pill pub-cite" href="{{ cite.url }}" target="_blank" rel="noopener" title="Google Scholar citations">Cited by <b>{{ cite.cites }}</b></a>
+        {% else %}
+      <span class="pub-pill pub-cite">Cited by <b>{{ cite.cites }}</b></span>
+        {% endif %}
+      {% endif %}
+      {% if link.pdf %}
+      <a class="pub-pill pub-link" href="{{ link.pdf }}" target="_blank" rel="noopener">PDF</a>
+      {% endif %}
+      {% if link.code %}
+      <a class="pub-pill pub-link" href="{{ link.code }}" target="_blank" rel="noopener">Code</a>
+      {% endif %}
+      {% if link.page %}
+      <a class="pub-pill pub-link" href="{{ link.page }}" target="_blank" rel="noopener">Project</a>
+      {% endif %}
+      {% if link.bibtex %}
+      <a class="pub-pill pub-link" href="{{ link.bibtex }}" target="_blank" rel="noopener">BibTeX</a>
+      {% endif %}
+      {% if link.notes %}
+      <span class="pub-note">{{ link.notes }}</span>
+      {% endif %}
+      {% if link.others %}
+      {{ link.others }}
+      {% endif %}
+    </div>
+  </div>
+</div>
+</li>

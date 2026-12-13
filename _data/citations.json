@@ -1,0 +1,108 @@
+{
+  "updated": "2026-12-13",
+  "total": 666,
+  "papers": {
+    "Prompt Contamination in Realistic Universal Cross-Domain Retrieval: Diagnosis and Text-Guided Rectification": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "Prompt Contamination in Realistic Universal Cross-Domain Retrieval: Diagnosis and Text-Guided Rectification",
+      "scholar_id": "UjeMnyMAAAAJ:bEWYMUwI8FkC"
+    },
+    "BiFocus: Evidence-Grounded Patch and Query-Token Calibration for Visual Document Retrieval": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "BiFocus: Evidence-Grounded Patch and Query-Token Calibration for Visual Document Retrieval",
+      "scholar_id": "UjeMnyMAAAAJ:iH-uZ7U-co4C"
+    },
+    "Evidence-Grounded Reliable Anchoring for Interactive Text-to-Image Person Re-identification": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "Evidence-Grounded Reliable Anchoring for Interactive Text-to-Image Person Re-identification",
+      "scholar_id": "UjeMnyMAAAAJ:j3f4tGmQtD8C"
+    },
+    "3D Object Detection and Knowledge Distillation in Autonomous Driving: A Survey": {
+      "cites": 1,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17328947312274190116",
+      "scholar_title": "3D Object Detection and Knowledge Distillation in Autonomous Driving: A Survey",
+      "scholar_id": "UjeMnyMAAAAJ:r0BpntZqJG4C"
+    },
+    "Structure-Aware Conditional Diffusion Generation for Incomplete Multi-View Clustering": {
+      "cites": 12,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=450556834312126995",
+      "scholar_title": "Structure-Aware Conditional Diffusion Generation for Incomplete Multi-View Clustering",
+      "scholar_id": "UjeMnyMAAAAJ:TQgYirikUcIC"
+    },
+    "Mamba-Driven Multi-View Discriminative Clustering via Global-Local Cross-View Sequence Modeling": {
+      "cites": 13,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8110310154361853284",
+      "scholar_title": "Mamba-Driven Multi-View Discriminative Clustering via Global-Local Cross-View Sequence Modeling",
+      "scholar_id": "UjeMnyMAAAAJ:R3hNpaxXUhUC"
+    },
+    "Knowledge Bridger: Towards Training-Free Missing Modality Completion": {
+      "cites": 37,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15215498136479095737",
+      "scholar_title": "Knowledge bridger: Towards training-free missing multi-modality completion",
+      "scholar_id": "UjeMnyMAAAAJ:ZeXyd9-uunAC"
+    },
+    "Incomplete Multi-view Clustering via Diffusion Contrastive Generation": {
+      "cites": 88,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10949207073730431626",
+      "scholar_title": "Incomplete Multi-view Clustering via Diffusion Contrastive Generation",
+      "scholar_id": "UjeMnyMAAAAJ:L8Ckcad2t8MC"
+    },
+    "Multi-branch Space Sharing Feature Aggregation for contrastive multi-view clustering": {
+      "cites": 28,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9294106754933403358",
+      "scholar_title": "Multi-branch Space Sharing Feature Aggregation for Contrastive Multi-view Clustering",
+      "scholar_id": "UjeMnyMAAAAJ:IWHjjKOFINEC"
+    },
+    "Ref2Inpaint: 3D Gaussian Inpainting via Visibility-Aware Mask Refinement and VLM-Guided Reference Retrieval.": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "Ref2Inpaint: 3D Gaussian Inpainting via Visibility-Aware Mask Refinement and VLM-Guided Reference Retrieval.",
+      "scholar_id": "UjeMnyMAAAAJ:e5wmG9Sq2KIC"
+    },
+    "GlassSplat: Geometric Consistency and Pruning for Reflection-Free 3D Scene Reconstruction.": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "GlassSplat: Geometric Consistency and Pruning for Reflection-Free 3D Scene Reconstruction",
+      "scholar_id": "UjeMnyMAAAAJ:_Qo2XoVZTnwC"
+    },
+    "SaF-AD: Saliency-Adaptive and Feature-Consistent Diffusion for Industrial Anomaly Detection.": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "SaF-AD: Saliency-Adaptive and Feature-Consistent Diffusion for Industrial Anomaly Detection.",
+      "scholar_id": "UjeMnyMAAAAJ:RHpTSmoSYBkC"
+    },
+    "SAND: Semantic-Aware Anomaly Detection withRegion-Consistent Memory for Noisy Training": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "SAND: Semantic-Aware Anomaly Detection withRegion-Consistent Memory for Noisy Training",
+      "scholar_id": "UjeMnyMAAAAJ:4JMBOYKVnBMC"
+    },
+    "Robust Cross-Modal Deepfake Detection via Facial UV Maps and Momentum Contrastive Learning": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "Robust Cross-Modal Deepfake Detection via Facial UV Maps and Momentum Contrastive Learning",
+      "scholar_id": "UjeMnyMAAAAJ:-f6ydRqryjwC"
+    },
+    "LO-Gaussian: Gaussian Splatting for Low-light and Overexposure Scenes through Simulated Filter": {
+      "cites": 7,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16603190601490213865",
+      "scholar_title": "Lo-gaussian: Gaussian splatting for low-light and overexposure scenes through simulated filter",
+      "scholar_id": "UjeMnyMAAAAJ:7PzlFSSx8tAC"
+    },
+    "Anchor-sharing and Cluster-wise Contrastive Network for Multi-View Representation Learning": {
+      "cites": 86,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15974732161705275329",
+      "scholar_title": "Anchor-sharing and cluster-wise contrastive network for multiview representation learning",
+      "scholar_id": "UjeMnyMAAAAJ:dhFuZR0502QC"
+    },
+    "GCFAgg: Global and Cross-view Feature Aggregation for Multi-view Clustering": {
+      "cites": 394,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11337791363607179031",
+      "scholar_title": "Gcfagg: Global and cross-view feature aggregation for multi-view clustering",
+      "scholar_id": "UjeMnyMAAAAJ:8k81kl-MbHgC"
+    }
+  }
+}
