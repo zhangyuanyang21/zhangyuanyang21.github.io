@@ -92,7 +92,7 @@ I am currently a Ph.D. student at [Southeast University](https://www.seu.edu.cn/
 </style>
 
 
-## 🔥 News
+<h2 id="news">🔥 News</h2>
 
 <div class="news-scroll" aria-label="News archive">
   <ul class="news-list">
