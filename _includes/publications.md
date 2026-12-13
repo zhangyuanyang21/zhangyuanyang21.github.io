@@ -1,5 +1,5 @@
 <div class="publications-heading">
-  <h2 id="📝 Selected Publications">Publications</h2>
+  <h2 id="publications">📝 Selected Publications</h2>
   <button
     type="button"
     class="show-publications-button"
