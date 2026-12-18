@@ -1,5 +1,5 @@
 main:
-
+  
   - title: "Prompt Contamination in Realistic Universal Cross-Domain Retrieval: Diagnosis and Text-Guided Rectification"
     authors: "Jiangyue Chen, Li Yao<sup>†</sup>, <strong>Yuanyang Zhang</strong><sup>†</sup>, Xinwei Li"
     conference_short: CIKM
@@ -21,6 +21,17 @@ main:
     bibtex:
     image: ./assets/img/bifocus-method.png
     primary_author: false
+
+  - title: "Robust Incomplete Multi-view Clustering via Cycle-Consistent Optimal Transport and Hybrid Imputation"
+    authors: "<strong>Yuanyang Zhang</strong>, Xinhang Wan, Jiyuan Liu, Jie Xu, Li Yao<sup>†</sup>, Yijie Lin<sup>†</sup>, Tien-Tsin Wong"
+    conference_short: ACM MM
+    venue: "ACM MM 2026"   # tag shown on the page
+    conference: "ACM International Conference on Multimedia (ACM MM), 2026."
+    pdf: https://dl.acm.org/doi/10.1145/3767308.3835003
+    code: https://github.com/tanghaotian3845/EGRA
+    bibtex:
+    image: ./assets/img/COTHI.jpg
+    primary_author: true
 
   - title: "Evidence-Grounded Reliable Anchoring for Interactive Text-to-Image Person Re-identification"
     authors: "Haotian Tang, Li Yao<sup>†</sup>, <strong>Yuanyang Zhang</strong><sup>†</sup>"
