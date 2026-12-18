@@ -96,6 +96,14 @@ I am currently a Ph.D. student at [Southeast University](https://www.seu.edu.cn/
 
 <div class="news-scroll" aria-label="News archive">
   <ul class="news-list">
+      <li class="news-item">
+      <span class="news-date">Dec. 2026</span>
+      <span class="news-text">🎉 One papers accepted by IEEE TCSVT!</span>
+    </li>
+       <li class="news-item">
+      <span class="news-date">Dec. 2026</span>
+      <span class="news-text">🎉 One papers accepted by ICLR 2027!</span>
+    </li>
     <li class="news-item">
       <span class="news-date">Aug. 2026</span>
       <span class="news-text">🎉 Two papers accepted by CIKM 2026!</span>
