@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "total": 666,
+  "updated": "2026-12-18",
+  "total": 669,
   "papers": {
     "Prompt Contamination in Realistic Universal Cross-Domain Retrieval: Diagnosis and Text-Guided Rectification": {
       "cites": 0,
@@ -13,6 +13,12 @@
       "url": "",
       "scholar_title": "BiFocus: Evidence-Grounded Patch and Query-Token Calibration for Visual Document Retrieval",
       "scholar_id": "UjeMnyMAAAAJ:iH-uZ7U-co4C"
+    },
+    "Robust Incomplete Multi-view Clustering via Cycle-Consistent Optimal Transport and Hybrid Imputation": {
+      "cites": 0,
+      "url": "",
+      "scholar_title": "Robust Incomplete Multi-view Clustering via Cycle-Consistent Optimal Transport and Hybrid Imputation",
+      "scholar_id": "UjeMnyMAAAAJ:isC4tDSrTZIC"
     },
     "Evidence-Grounded Reliable Anchoring for Interactive Text-to-Image Person Re-identification": {
       "cites": 0,
@@ -45,7 +51,7 @@
       "scholar_id": "UjeMnyMAAAAJ:ZeXyd9-uunAC"
     },
     "Incomplete Multi-view Clustering via Diffusion Contrastive Generation": {
-      "cites": 88,
+      "cites": 90,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10949207073730431626",
       "scholar_title": "Incomplete Multi-view Clustering via Diffusion Contrastive Generation",
       "scholar_id": "UjeMnyMAAAAJ:L8Ckcad2t8MC"
@@ -99,7 +105,7 @@
       "scholar_id": "UjeMnyMAAAAJ:dhFuZR0502QC"
     },
     "GCFAgg: Global and Cross-view Feature Aggregation for Multi-view Clustering": {
-      "cites": 394,
+      "cites": 395,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11337791363607179031",
       "scholar_title": "Gcfagg: Global and cross-view feature aggregation for multi-view clustering",
       "scholar_id": "UjeMnyMAAAAJ:8k81kl-MbHgC"
