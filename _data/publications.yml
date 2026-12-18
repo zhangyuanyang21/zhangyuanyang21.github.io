@@ -27,8 +27,8 @@ main:
     conference_short: ACM MM
     venue: "ACM MM 2026"   # tag shown on the page
     conference: "ACM International Conference on Multimedia (ACM MM), 2026."
-    pdf: https://dl.acm.org/doi/10.1145/3767308.3835003
-    code: https://github.com/tanghaotian3845/EGRA
+    pdf: https://dl.acm.org/doi/pdf/10.1145/3767308.3835267
+    code: 
     bibtex:
     image: ./assets/img/COTHI.jpg
     primary_author: true
