@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "total": 669,
+  "updated": "2026-12-23",
+  "total": 674,
   "papers": {
     "Prompt Contamination in Realistic Universal Cross-Domain Retrieval: Diagnosis and Text-Guided Rectification": {
       "cites": 0,
@@ -45,13 +45,13 @@
       "scholar_id": "UjeMnyMAAAAJ:R3hNpaxXUhUC"
     },
     "Knowledge Bridger: Towards Training-Free Missing Modality Completion": {
-      "cites": 37,
+      "cites": 38,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15215498136479095737",
       "scholar_title": "Knowledge bridger: Towards training-free missing multi-modality completion",
       "scholar_id": "UjeMnyMAAAAJ:ZeXyd9-uunAC"
     },
     "Incomplete Multi-view Clustering via Diffusion Contrastive Generation": {
-      "cites": 90,
+      "cites": 93,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10949207073730431626",
       "scholar_title": "Incomplete Multi-view Clustering via Diffusion Contrastive Generation",
       "scholar_id": "UjeMnyMAAAAJ:L8Ckcad2t8MC"
@@ -105,7 +105,7 @@
       "scholar_id": "UjeMnyMAAAAJ:dhFuZR0502QC"
     },
     "GCFAgg: Global and Cross-view Feature Aggregation for Multi-view Clustering": {
-      "cites": 395,
+      "cites": 396,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11337791363607179031",
       "scholar_title": "Gcfagg: Global and cross-view feature aggregation for multi-view clustering",
       "scholar_id": "UjeMnyMAAAAJ:8k81kl-MbHgC"
