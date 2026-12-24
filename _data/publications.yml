@@ -97,7 +97,6 @@ main:
     venue: "AAAI 2025"   # tag shown on the page
     conference: "AAAI Conference on Artificial Intelligence (AAAI), 2025."
     pdf: https://ojs.aaai.org/index.php/AAAI/article/view/34424
-    code: https://github.com/zhangyuanyang21/2025-AAAI-DCG
     # page: https://class-il.mpi-inf.mpg.de/mnemonics/
     bibtex:
     # notes: Oral Presentation
