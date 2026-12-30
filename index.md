@@ -3,7 +3,7 @@ layout: homepage
 ---
 
 
-I am currently a Ph.D. student at [Southeast University](https://www.seu.edu.cn/), supervised by [Prof. Li Yao]. I am a Ph.D. student at [Southeast University](https://www.seu.edu.cn/), advised by Prof. Li Yao. I am also a visiting Ph.D. student in the [xML Lab](https://sites.google.com/view/xml-nus) at the National University of Singapore, where I work with [Prof. Xinchao Wang](https://sites.google.com/site/sitexinchaowang/).
+I am currently a Ph.D. student at [Southeast University](https://www.seu.edu.cn/), supervised by Prof. Li Yao. I am also a visiting Ph.D. student in the [xML Lab](https://sites.google.com/view/xml-nus) at the National University of Singapore, where I work with Prof.[Xinchao Wang](https://sites.google.com/site/sitexinchaowang/).
 
 If you are interested in our research topics or would like to discuss ideas, please feel free to contact me via email or [WeChat](assets/img/wechat.jpg).
 
