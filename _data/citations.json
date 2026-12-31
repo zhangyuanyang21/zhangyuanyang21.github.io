@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "total": 682,
+  "updated": "2026-12-31",
+  "total": 681,
   "papers": {
     "Prompt Contamination in Realistic Universal Cross-Domain Retrieval: Diagnosis and Text-Guided Rectification": {
       "cites": 0,
@@ -39,7 +39,7 @@
       "scholar_id": "UjeMnyMAAAAJ:TQgYirikUcIC"
     },
     "Mamba-Driven Multi-View Discriminative Clustering via Global-Local Cross-View Sequence Modeling": {
-      "cites": 13,
+      "cites": 12,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8110310154361853284",
       "scholar_title": "Mamba-Driven Multi-View Discriminative Clustering via Global-Local Cross-View Sequence Modeling",
       "scholar_id": "UjeMnyMAAAAJ:R3hNpaxXUhUC"
